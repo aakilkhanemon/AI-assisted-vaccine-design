@@ -5,10 +5,6 @@
 [![Python: 3.10](https://img.shields.io/badge/Python-3.10-brightgreen.svg)](https://www.python.org/)
 [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22865532-blue.svg)](https://doi.org/10.5281/zenodo.22865532)
 
-<p align="center">
-  <img src="assets/graphical_abstract.png" alt="Graphical Abstract" width="100%">
-</p>
-
 Official implementation and validation codebase for:  
 **"AI-Driven Design of Next-Generation Immunoinformatics Multi-Epitope Subunit Vaccine Targeting the Most Virulent Mpox Proteome: A Structural and Kinetic Validation Framework"**  
 *Mohammed Emon, Noimul Hasan Siddiqque, Md. Enamul Haque* (bioRxiv preprint doi: [10.64898/2026.10.04.756542](https://doi.org/10.64898/2026.10.04.756542)).
