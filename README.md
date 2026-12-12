@@ -9,6 +9,10 @@ Official implementation and validation codebase for:
 **"AI-Driven Design of Next-Generation Immunoinformatics Multi-Epitope Subunit Vaccine Targeting the Most Virulent Mpox Proteome: A Structural and Kinetic Validation Framework"**  
 *Mohammed Emon, Noimul Hasan Siddiqque, Md. Enamul Haque* (bioRxiv preprint doi: [10.64898/2026.10.04.756542](https://doi.org/10.64898/2026.10.04.756542)).
 
+<p align="center">
+  <img src="assests/Architectural_Workflow.png" alt="AI-Driven Kinetic and Structural Validation
+" width="850">
+</p>
 ---
 
 ## Key Highlights
