@@ -10,7 +10,7 @@ Official implementation and validation codebase for:
 *Mohammed Emon, Noimul Hasan Siddiqque, Md. Enamul Haque* (bioRxiv preprint doi: [10.64898/2026.10.04.756542](https://doi.org/10.64898/2026.10.04.756542)).
 
 <p align="center">
-  <img src="assests/Architectural_Workflow.png" alt="AI-Driven Kinetic and Structural Validation
+  <img src="assests/Architectural_workflow.png" alt="AI-Driven Kinetic and Structural Validation
 " width="850">
 </p>
 ---
